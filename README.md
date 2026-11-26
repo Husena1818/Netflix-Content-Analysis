@@ -26,3 +26,6 @@ Data Analysis | Data Cleaning | Tableau | Dashboard Development | Data Visualiza
 
 ## Dashboard Link
 Add your Tableau Public dashboard link here.
+## Dashboard Preview
+
+![Netflix Dashboard](Netflix-Content-Analysis.png)
